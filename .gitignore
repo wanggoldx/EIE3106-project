@@ -1,0 +1,18 @@
+# Build outputs
+*.o
+*.exe
+*.hex
+*.bin
+
+# STM32
+*.elf
+*.map
+*.d
+
+# Keil/IAR
+*.uvprojx
+*.uvoptx
+*.ewp
+
+# General
+*.log
